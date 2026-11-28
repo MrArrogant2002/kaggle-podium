@@ -1,0 +1,10 @@
+{
+  "name": "kaggle-podium",
+  "description": "Compete to win paid Kaggle competitions: rules and metric recon, research of discussions and past winning solutions, CV-first experimentation, and guarded submissions through the Kaggle CLI.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Rapolu Eswara Balu"
+  },
+  "license": "MIT",
+  "keywords": ["kaggle", "competitions", "machine-learning", "cross-validation", "ensembling", "code-competitions"]
+}

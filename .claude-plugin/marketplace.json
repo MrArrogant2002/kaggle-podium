@@ -1,0 +1,16 @@
+{
+  "name": "kaggle-podium",
+  "owner": {
+    "name": "Rapolu Eswara Balu"
+  },
+  "description": "Claude Code plugin for competing in and winning Kaggle competitions.",
+  "plugins": [
+    {
+      "name": "kaggle-podium",
+      "source": "./",
+      "description": "Recon, research, CV-first experimentation and guarded submissions for paid Kaggle competitions.",
+      "category": "data-science",
+      "keywords": ["kaggle", "competitions", "machine-learning"]
+    }
+  ]
+}
