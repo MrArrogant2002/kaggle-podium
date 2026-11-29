@@ -27,7 +27,7 @@ claude plugin marketplace add ./kaggle-podium
 claude plugin install kaggle-podium@kaggle-podium
 
 # from GitHub, once published
-claude plugin marketplace add <github-user>/kaggle-podium
+claude plugin marketplace add https://github.com/MrArrogant2002/kaggle-podium.git
 claude plugin install kaggle-podium@kaggle-podium
 ```
 
